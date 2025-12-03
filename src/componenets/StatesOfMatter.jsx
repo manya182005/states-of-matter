@@ -36,6 +36,7 @@ const [state,setState]=useState({sate:"liquid",image:water});
   return (
     <div>
       <div className="container"></div>
+      <div className='background'>
       
       <div>Temperature {temperature}</div>
       <button onClick={increaseTemp}>Increase</button>
@@ -43,6 +44,7 @@ const [state,setState]=useState({sate:"liquid",image:water});
       <button onClick={resetTemp}>Reset</button>
       <img src={state.image} alt={state.state} height={100} width={100}/>
       <div>State: {state.state}</div>
+    </div>
     </div>
   );
 };
