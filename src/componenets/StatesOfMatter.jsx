@@ -10,7 +10,7 @@ const [state,setState]=useState({sate:"liquid",image:water});
 
 
  const increaseTemp=()=>{
-    setTemperature(temperature+10);
+    setTemperature(temperature+10 );
  }
  const decreaseTemp=()=>{
     setTemperature(temperature-10);
